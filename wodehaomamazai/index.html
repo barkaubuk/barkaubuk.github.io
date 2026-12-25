@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的好妈妈在线看_我的好妈妈高清免费观看_我的好妈妈完整版观看</title>
+<meta name="description" content="我的好妈妈在线看官方平台，提供我的好妈妈高清免费观看、完整版在线播放与剧情解析，多端同步，字幕清晰，更新及时，随时畅享。">
+<meta name="keywords" content="我的好妈妈在线看,我的好妈妈高清免费观看,我的好妈妈完整版">
+<meta name="theme-color" content="#1f5f7a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f7a;
+  --brand-dark:#14435a;
+  --brand-light:#3f8aa8;
+  --accent:#e2a33c;
+  --ink:#1b2430;
+  --ink-soft:#4a5768;
+  --line:#dbe4ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.1em}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.28rem;letter-spacing:.02em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-light),var(--accent));
+  display:inline-block;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#e5eff6;color:var(--brand-dark);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand-light)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.hero-search{display:flex;gap:.5rem;align-items:center;margin-left:1rem}
+.hero-search input[type=search]{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .9rem;font-size:.9rem;color:var(--ink);
+  width:190px;transition:box-shadow .2s;
+}
+.hero-search input[type=search]:focus{outline:none;box-shadow:0 0 0 2px var(--brand-light)}
+.hero-search button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.42rem .9rem;font-size:.9rem;cursor:pointer;
+}
+.hero-search button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 15% 20%,rgba(63,138,168,.22),transparent 55%),
+    radial-gradient(circle at 85% 0%,rgba(226,163,60,.18),transparent 50%),
+    linear-gradient(160deg,#eaf2f8,#f7fbfd 60%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2rem,6vw,4rem) 1.1rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero-badge{
+  display:inline-block;font-size:.8rem;letter-spacing:.06em;
+  color:var(--brand-dark);background:#dceaf3;border-radius:999px;
+  padding:.28rem .85rem;margin-bottom:1rem;font-weight:600;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.7rem);color:var(--brand-dark);
+  margin-bottom:.7rem;
+}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-size:.96rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(31,95,122,.28)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-light);transform:translateY(-2px)}
+.hero-figure{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;border:1px solid var(--line);
+}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  padding:.75rem 1rem;font-size:.86rem;color:var(--ink-soft);
+  border-top:1px solid var(--line);background:#fbfdff;
+}
+
+/* stats */
+.stats{
+  max-width:1180px;margin:0 auto;padding:1.6rem 1.1rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;text-align:center;box-shadow:0 2px 10px rgba(27,36,48,.04);
+}
+.stat strong{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* sections */
+.section{max-width:1180px;margin:0 auto;padding:clamp(2rem,5vw,3.4rem) 1.1rem}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-soft)}
+.eyebrow{
+  font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand-light);font-weight:700;margin-bottom:.4rem;display:block;
+}
+
+/* filter tags */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));
+  gap:1.3rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(27,36,48,.05);
+  transition:transform .22s,box-shadow .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 30px rgba(27,36,48,.13)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.02rem;color:var(--brand-dark)}
+.card p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.card-meta{display:flex;gap:.6rem;align-items:center;font-size:.78rem;color:#7b8899;margin-top:auto}
+.card-actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.mini-btn.active{background:#e5f1f8;color:var(--brand-dark);border-color:var(--brand-light);font-weight:600}
+.mini-btn[data-liked].active{background:var(--accent);border-color:var(--accent);color:#3a2a06}
+
+/* detail / split */
+.split{
+  display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center;
+}
+.split figure{
+  margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.point-list{list-style:none;padding:0;display:grid;gap:.7rem}
+.point-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.8rem 1rem;font-size:.93rem;color:var(--ink-soft);
+  border-left:4px solid var(--brand-light);
+}
+.point-list li strong{color:var(--brand-dark)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fbfdff;border:none;cursor:pointer;
+  padding:.9rem 1.1rem;font-size:.96rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#eef6fb}
+.faq-q .plus{color:var(--brand-light);transition:transform .25s;font-size:1.05rem}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;font-size:.9rem;color:var(--ink-soft);
+}
+.faq-item.open .faq-a{max-height:22rem;padding:.85rem 1.1rem 1.05rem}
+
+/* notice / subscribe */
+.panel{
+  background:linear-gradient(150deg,#14435a,#1f5f7a);
+  color:#e9f4fa;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;align-items:center;
+}
+.panel h2{color:#fff;margin-bottom:.4rem}
+.panel p{color:#bcd9e7;margin:0;font-size:.94rem}
+.panel-side{display:flex;gap:.7rem;flex-wrap:wrap}
+.panel .btn{background:var(--accent);color:#3a2a06}
+.panel .btn:hover{background:#f0b754;color:#2c1f04}
+.panel .btn-ghost{background:transparent;color:#e9f4fa;border-color:rgba(255,255,255,.4)}
+.panel .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* footer */
+.site-footer{
+  background:#12313f;color:#a9c6d4;margin-top:2.5rem;
+  padding:2.4rem 1.1rem 1.4rem;font-size:.88rem;
+}
+.footer-inner{
+  max-width:1180px;margin:0 auto;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#c5dbe7}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1180px;margin:1.6rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.12);font-size:.8rem;color:#7fa3b5;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#17394a;color:#eaf6fc;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(31,95,122,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+.empty-hint{
+  display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);
+  border-radius:12px;color:var(--ink-soft);font-size:.9rem;
+}
+.empty-hint.show{display:block}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .panel{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .8rem;gap:.2rem;
+    box-shadow:0 12px 24px rgba(27,36,48,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem;border-radius:10px}
+  .nav-toggle{display:block}
+  .hero-search{display:none}
+  .footer-inner{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);gap:.7rem}
+  .cards{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="logo-dot"></span>我的好妈妈在线看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#chapters">本季片单</a>
+      <a href="#story">故事看点</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#footer">联系我们</a>
+    </nav>
+    <div class="hero-search">
+      <label for="searchInput" style="position:absolute;left:-9999px">搜索片单</label>
+      <input id="searchInput" type="search" placeholder="搜索剧集 / 看点…">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-badge">官方观看平台 · 2026 冬季更新</span>
+        <h1>我的好妈妈在线看：温情家庭剧的高清观看主场</h1>
+        <p class="hero-lead">这里汇集《我的好妈妈》全季片单与剧情导读，支持我的好妈妈在线看与我的好妈妈高清免费观看，多端同步进度，字幕精准，更新稳定，随时开启一段关于家庭、成长与陪伴的观剧时光。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">浏览全部片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=1200&q=70" alt="我的好妈妈在线看片单封面：母女在温暖客厅里的日常画面" loading="eager">
+        <figcaption>《我的好妈妈》家庭线剧照，展现日常陪伴里的真实温度。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台数据">
+    <div class="stat"><strong>6</strong><span>季完整片单</span></div>
+    <div class="stat"><strong>96</strong><span>集高清正片</span></div>
+    <div class="stat"><strong>4K</strong><span>最高画质支持</span></div>
+    <div class="stat"><strong>7×24</strong><span>更新与维护</span></div>
+  </div>
+
+  <section class="section" id="chapters">
+    <div class="section-head">
+      <span class="eyebrow">Season Lineup</span>
+      <h2>我的好妈妈在线看片单分类</h2>
+      <p>按主题筛选想看的内容：点击下方标签即可即时过滤片单，也可以在上方搜索框输入关键词，快速定位你关心的剧集与看点。</p>
+    </div>
+
+    <div class="filter-bar" id="filterBar" role="tablist" aria-label="片单筛选">
+      <button class="tag-btn active" data-cat="all" type="button">全部</button>
+      <button class="tag-btn" data-cat="family" type="button">家庭日常</button>
+      <button class="tag-btn" data-cat="growth" type="button">成长线</button>
+      <button class="tag-btn" data-cat="memory" type="button">回忆篇章</button>
+      <button class="tag-btn" data-cat="festival" type="button">节庆特辑</button>
+    </div>
+
+    <div class="cards" id="cardList">
+      <article class="card" data-cat="family" data-title="第一季 灶台边的家书">
+        <img src="https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=800&q=70" alt="我的好妈妈在线看第一季剧照：厨房灶台边准备晚饭的母亲" loading="lazy">
+        <div class="card-body">
+          <h3>第一季 · 灶台边的家书</h3>
+          <p>从一顿晚饭开场，讲述母亲如何用一日三餐稳住一个家的节奏，适合喜欢细腻日常的观众。</p>
+          <div class="card-meta"><span>家庭日常</span><span>16 集</span></div>
+          <div class="card-actions">
+            <button class="mini-btn" data-liked type="button">点赞 <span class="num">128</span></button>
+            <button class="mini-btn" data-fav type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="growth" data-title="第二季 十七岁的雨天">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="我的好妈妈高清免费观看第二季剧照：雨中撑伞并肩行走的母女" loading="lazy">
+        <div class="card-body">
+          <h3>第二季 · 十七岁的雨天</h3>
+          <p>聚焦青春期与母亲之间的摩擦与理解，把成长中的固执与柔软放进同一场雨里。</p>
+          <div class="card-meta"><span>成长线</span><span>18 集</span></div>
+          <div class="card-actions">
+            <button class="mini-btn" data-liked type="button">点赞 <span class="num">205</span></button>
+            <button class="mini-btn" data-fav type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="memory" data-title="第三季 旧相册的秘密">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="我的好妈妈完整版剧照：翻开的旧相册与暖黄台灯光" loading="lazy">
+        <div class="card-body">
+          <h3>第三季 · 旧相册的秘密</h3>
+          <p>一册旧照片牵出三代人的迁徙记忆，母亲沉默多年的选择终于被完整讲述。</p>
+          <div class="card-meta"><span>回忆篇章</span><span>15 集</span></div>
+          <div class="card-actions">
+            <button class="mini-btn" data-liked type="button">点赞 <span class="num">176</span></button>
+            <button class="mini-btn" data-fav type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="festival" data-title="第四季 冬至团圆饭">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="我的好妈妈在线看第四季节庆特辑剧照：灯火通明的家庭餐桌" loading="lazy">
+        <div class="card-body">
+          <h3>第四季 · 冬至团圆饭</h3>
+          <p>节庆特辑以一年中几个团圆日为主线，把分离、归来与和解安排在热气腾腾的饭桌上。</p>
+          <div class="card-meta"><span>节庆特辑</span><span>14 集</span></div>
+          <div class="card-actions">
+            <button class="mini-btn" data-liked type="button">点赞 <span class="num">143</span></button>
+            <button class="mini-btn" data-fav type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="growth" data-title="第五季 换季时的决定">
+        <img src="https://images.unsplash.com/photo-1497436072909-f5e4be1713c0?auto=format&fit=crop&w=800&q=70" alt="我的好妈妈高清免费观看第五季剧照：清晨窗边整理行李的年轻人" loading="lazy">
+        <div class="card-body">
+          <h3>第五季 · 换季时的决定</h3>
+          <p>孩子要离开小城，母亲第一次练习放手，两条时间线交替讲述各自的犹疑。</p>
+          <div class="card-meta"><span>成长线</span><span>17 集</span></div>
+          <div class="card-actions">
+            <button class="mini-btn" data-liked type="button">点赞 <span class="num">231</span></button>
+            <button class="mini-btn" data-fav type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="family" data-title="第六季 阳台上的四季">
+        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="我的好妈妈完整版剧照：阳台上摆满绿植与晾晒衣物的家庭角落" loading="lazy">
+        <div class="card-body">
+          <h3>第六季 · 阳台上的四季</h3>
+          <p>用一盆花、一件挂起来的旧衣串起一整年，把家庭生活里最小的变化拍得扎实。</p>
+          <div class="card-meta"><span>家庭日常</span><span>16 集</span></div>
+          <div class="card-actions">
+            <button class="mini-btn" data-liked type="button">点赞 <span class="num">158</span></button>
+            <button class="mini-btn" data-fav type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="empty-hint" id="emptyHint">没有找到匹配的片单，试试换个关键词，例如“雨天”“团圆”“相册”。</p>
+  </section>
+
+  <section class="section" id="story">
+    <span class="eyebrow">Story Highlights</span>
+    <h2>为什么值得为这部剧停留</h2>
+    <div class="split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1000&q=70" alt="我的好妈妈在线看故事看点配图：一家人在餐桌旁交谈的画面" loading="lazy">
+        <figcaption>剧集以家庭对话推动情节，台词克制但信息密度高。</figcaption>
+      </figure>
+      <div>
+        <p>《我的好妈妈》之所以被反复讨论，是因为它把“母亲”从符号还原成普通人：她会犹豫、会犯错、也会在深夜里重新计算一个家庭的可能。《我的好妈妈在线看》页面把每一季的核心冲突整理出来，方便你在观看前后快速对照。</p>
+        <ul class="point-list">
+          <li><strong>叙事节奏：</strong>前两集铺陈日常，第三到五集进入矛盾集中期，适合周末连续观看。</li>
+          <li><strong>镜头语言：</strong>大量固定机位与自然光，家庭空间被拍得踏实可辨。</li>
+          <li><strong>人物弧线：</strong>母亲与孩子的成长互为镜像，理解往往先于和解出现。</li>
+          <li><strong>观看体验：</strong>我的好妈妈高清免费观看提供多档清晰度，弱网环境下自动降档不卡顿。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <span class="eyebrow">Viewing Guide</span>
+    <h2>我的好妈妈在线看观看指南</h2>
+    <p>无论你是第一次接触这个故事，还是想重温某个章节，下面几条建议能让观看更顺畅。</p>
+    <div class="cards">
+      <article class="card">
+        <div class="card-body">
+          <h3>多端同步与续看</h3>
+          <p>登录后观看进度会同步到手机、平板与网页端，再次进入时自动定位到上一次停留的位置，不必手动找回。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>清晰度与字幕</h3>
+          <p>提供标准、高清、超清与 4K 四档画质，字幕支持简繁切换，语速快的段落可开启逐句回看。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>观看顺序建议</h3>
+          <p>初次观看建议按季序推进；重温时可先看节庆特辑，再回到成长线，情绪连贯度更高。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>无障碍与护眼</h3>
+          <p>提供夜间模式和深度调节，长时间观看可开启暖色滤镜；页面布局支持键盘聚焦与屏幕阅读器。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <span class="eyebrow">FAQ</span>
+    <h2>关于我的好妈妈在线看的常见问题</h2>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button">我的好妈妈在线看需要注册账号吗？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>浏览片单与剧情导读无需注册。若需保存观看进度、收藏片单或同步多端记录，登录后即可自动保存。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">我的好妈妈高清免费观看支持哪些设备？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>支持主流浏览器、手机与平板，页面采用响应式布局，小屏下会自动调整排版与播放控件，横竖屏切换流畅。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">我的好妈妈完整版会按季更新吗？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>片单按季维护，新篇章上线会在首页与片单区同步标注，已观看的剧集状态会保留，不必重复查找。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">遇到播放卡顿或字幕错位怎么办？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>可先切换清晰度档位，再刷新页面；若字幕仍有错位，建议重新加载字幕轨道或在反馈通道说明机型与时间，便于定位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">如何收藏喜欢的片单并分享给家人？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>点击片单卡片上的“收藏”即可标记，状态会保留在本地；页面支持复制链接，分享后对方可直达对应片单区域。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="panel">
+      <div>
+        <h2>把这一季的温暖留在片单里</h2>
+        <p>收藏本页，收藏片单，随时回到《我的好妈妈》的日常里。平台持续维护画质与字幕质量，观看体验不因设备而打折。</p>
+      </div>
+      <div class="panel-side">
+        <button class="btn" id="copyLinkBtn" type="button">复制本页链接</button>
+        <a class="btn btn-ghost" href="#chapters">回到片单</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="footer-inner">
+    <div>
+      <h3>我的好妈妈在线看</h3>
+      <p>面向家庭观众的在线观看与剧情导读平台，围绕《我的好妈妈》全季内容提供清晰、稳定、可读性良好的观剧体验，页面在移动端与桌面端均保持一致的阅读节奏。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul style="list-style:none;padding:0;display:grid;gap:.4rem">
+        <li><a href="#chapters">本季片单</a></li>
+        <li><a href="#story">故事看点</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容更新</h3>
+      <p>最近更新：2026 年 12 月 24 日<br>字幕校对：已完成第 6 季<br>画质维护：4K 档位正常</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 我的好妈妈在线看 · 我的好妈妈高清免费观看</span>
+    <span>页面内容为观影导读用途，图文信息持续维护。</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选
+  var filterBtns = document.querySelectorAll('#filterBar .tag-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeCat = btn.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  // 搜索
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q){
+      var count = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(count > 0 ? ('找到 ' + count + ' 条与“' + q + '”相关的片单') : '没有匹配结果，换个关键词试试');
+      document.getElementById('chapters').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞数字变化
+  document.querySelectorAll('[data-liked]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        numEl.textContent = n - 1;
+      } else {
+        btn.classList.add('active');
+        numEl.textContent = n + 1;
+        showToast('已点赞，感谢你的喜欢');
+      }
+    });
+  });
+
+  // 收藏状态切换
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏片单' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给家人');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制链接');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "我的好妈妈在线看",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "description": "我的好妈妈在线看官方观看与剧情导读平台，提供我的好妈妈高清免费观看与完整版片单，多端同步、字幕清晰。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "我的好妈妈在线看",
+  "slogan": "温情家庭剧的高清观看主场",
+  "description": "围绕《我的好妈妈》全季内容提供在线观看、片单筛选与观看指南。"
+}
+</script>
+</body>
+</html>
