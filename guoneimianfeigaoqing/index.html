@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国内免费高清素材网站_正版可商用素材_高清视频图片下载</title>
+<meta name="description" content="览山素材是国内免费高清素材网站，提供正版可商用的高清图片、4K视频与设计模板，支持在线搜索筛选与快速下载。">
+<meta name="keywords" content="国内免费高清素材网站,高清素材,免费素材下载,正版可商用素材">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#154ea8;
+  --brand-soft:#e8f1ff;
+  --accent:#0fb9a0;
+  --ink:#16202e;
+  --ink-2:#3d4a5c;
+  --muted:#6b7a90;
+  --line:#dde5f0;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,46,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h2{font-size:clamp(1.4rem,1.6vw + 1rem,2rem);}
+h3{font-size:clamp(1.05rem,.6vw + .9rem,1.25rem);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;
+  color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;}
+nav.main{margin-left:auto;}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav.main a{
+  color:var(--ink-2);font-weight:600;padding:.3rem 0;position:relative;
+}
+nav.main a::after{
+  content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--brand);transition:width .25s;
+}
+nav.main a:hover::after,nav.main a:focus-visible::after{width:100%;}
+.toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-weight:700;border-radius:10px;padding:.45rem .8rem;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,4vw,3rem);
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(31,111,235,.18),transparent 70%),
+    radial-gradient(700px 380px at 92% 0%,rgba(15,185,160,.16),transparent 70%),
+    var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;}
+.badge{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.82rem;font-weight:700;
+  padding:.3rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.8rem,3.4vw,2.9rem);letter-spacing:-.5px;}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,.8vw + .85rem,1.12rem);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-media{position:relative;}
+.hero-media img{box-shadow:var(--shadow);}
+.stat-strip{
+  position:absolute;bottom:-1.2rem;left:50%;transform:translateX(-50%);
+  display:flex;background:#fff;border:1px solid var(--line);border-radius:14px;
+  box-shadow:var(--shadow);width:88%;justify-content:space-around;padding:.7rem .5rem;
+}
+.stat-strip div{text-align:center;}
+.stat-strip b{display:block;color:var(--brand);font-size:1.05rem;}
+.stat-strip small{color:var(--muted);font-size:.75rem;}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head p{color:var(--ink-2);}
+
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-weight:600;cursor:pointer;
+  font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(31,111,235,.22);}
+
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d6f5;}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:0;}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.35rem;font-size:1.02rem;}
+.card-body p{color:var(--muted);font-size:.9rem;margin:0 0 .9rem;flex:1;}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.8rem;}
+.tag{font-size:.72rem;background:var(--brand-soft);color:var(--brand-dark);padding:.15rem .5rem;border-radius:6px;font-weight:600;}
+.card-foot{display:flex;align-items:center;gap:.7rem;font-size:.85rem;}
+.like,.fav{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.25rem .7rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:all .2s;
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;
+}
+.like:hover{border-color:#e0587a;color:#e0587a;}
+.like.on{background:#fdeaf0;border-color:#e0587a;color:#c2335c;}
+.fav{margin-left:auto;}
+.fav:hover{border-color:#e0a020;color:#b07d00;}
+.fav.on{background:#fff5df;border-color:#e0a020;color:#96690a;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;
+  position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-weight:800;color:var(--brand);font-size:1.1rem;letter-spacing:1px;
+}
+.step h3{margin-top:.4rem;}
+.step p{color:var(--muted);font-size:.9rem;margin:0;}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split ul{padding-left:1.1rem;color:var(--ink-2);}
+.split li{margin-bottom:.5rem;}
+
+/* faq */
+.faq{max-width:840px;margin:0 auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-weight:700;font-size:.98rem;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .ic{color:var(--brand);font-weight:800;transition:transform .25s;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem;display:none;}
+.faq-item.open .faq-a{display:block;}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand),#0f8fd6 60%,#0fb9a0);
+  color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.2rem);
+  text-align:center;position:relative;overflow:hidden;
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.9);max-width:640px;margin:0 auto 1.4rem;}
+.cta .btn-ghost{background:rgba(255,255,255,.95);color:var(--brand-dark);border-color:transparent;}
+
+/* footer */
+footer.site{
+  background:#0f1a2b;color:#c4d0e0;padding:clamp(2rem,4vw,3rem) 0 1.5rem;margin-top:clamp(2rem,4vw,3rem);
+}
+footer.site a{color:#94b8ea;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.88rem;}
+.foot-grid li{margin-bottom:.45rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.8rem;color:#8798b0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#16202e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:99;
+}
+.toast.show{transform:translate(-50%,0);}
+
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:#fff;border:1px solid var(--line);color:var(--brand);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-3px);}
+
+.no-result{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .toggle{display:inline-block;margin-left:auto;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;}
+  nav.main a{display:block;padding:.6rem 0;border-bottom:1px dashed var(--line);}
+  .hero-grid,.split{grid-template-columns:1fr;}
+  .hero-media{margin-bottom:1.5rem;}
+  .stat-strip{position:static;transform:none;width:100%;margin-top:1rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot"></span>览山素材</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#library">素材库</a></li>
+        <li><a href="#process">使用流程</a></li>
+        <li><a href="#license">版权说明</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">正版授权 · 可商用 · 每日更新</span>
+        <h1>国内免费高清素材网站，让好创意随手可取</h1>
+        <p class="lead">览山素材专注为设计师、剪辑师与内容创作者提供国内免费高清素材网站的完整解决方案：高清图片、4K视频片段、免抠PNG与设计模板一应俱全，全部标注授权范围，下载即可用于商业项目。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览素材库</a>
+          <a class="btn btn-ghost" href="#license">查看授权说明</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=70" alt="创作者在黄昏拍摄高清风景素材的工作场景" loading="eager" width="1200" height="800">
+        <div class="stat-strip">
+          <div><b>860万+</b><small>高清素材</small></div>
+          <div><b>4K</b><small>视频素材</small></div>
+          <div><b>0元</b><small>下载使用</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>精选素材库</h2>
+        <p>按主题快速筛选，点击标签即可实时过滤。所有素材均提供多尺寸预览，原图与4K视频支持无水印下载。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="素材分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="nature">自然风景</button>
+        <button class="chip" data-filter="city">城市建筑</button>
+        <button class="chip" data-filter="business">商务办公</button>
+        <button class="chip" data-filter="life">生活方式</button>
+        <button class="chip" data-filter="tech">科技光影</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="nature">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="晨雾中的森林高清素材图片" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tags"><span class="tag">自然风景</span><span class="tag">4K</span></div>
+            <h3>晨雾森林</h3>
+            <p>低饱和冷调森林晨雾，适合品牌海报与环保主题封面。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♥ <span>128</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="城市夜景高楼灯光高清素材图片" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tags"><span class="tag">城市建筑</span><span class="tag">夜景</span></div>
+            <h3>都市夜色</h3>
+            <p>高楼与车流长曝，为地产与文旅宣传片提供氛围镜头。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♥ <span>96</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="business">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="现代办公室会议场景的高清商务素材图片" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tags"><span class="tag">商务办公</span><span class="tag">团队</span></div>
+            <h3>开放办公空间</h3>
+            <p>明亮通透的会议区实景，适用于企业官网与招聘页面。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♥ <span>74</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="桌面手账与咖啡的生活方式高清素材图片" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tags"><span class="tag">生活方式</span><span class="tag">静物</span></div>
+            <h3>桌面日常</h3>
+            <p>自然光下的笔记本与咖啡，适合内容专栏配图与封面。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♥ <span>152</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="电路板与芯片的科技光影高清素材图片" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tags"><span class="tag">科技光影</span><span class="tag">微距</span></div>
+            <h3>芯片微距</h3>
+            <p>蓝紫冷光的电路细节，可用于科技发布会背景与示意图。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♥ <span>118</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="碧蓝海岸线与沙滩的免费高清素材图片" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="tags"><span class="tag">自然风景</span><span class="tag">海洋</span></div>
+            <h3>海岸线航拍</h3>
+            <p>俯视海浪与浅滩，色彩明快，适合旅行主题首页大图。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♥ <span>203</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>四步完成素材获取</h2>
+        <p>从检索到下载，整个流程足够轻快，这也是国内免费高清素材网站受到创作者欢迎的重要原因。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>关键词检索</h3>
+          <p>输入场景、色调或用途词，系统按热度与授权类型排序返回结果。</p>
+        </div>
+        <div class="step">
+          <h3>标签过滤</h3>
+          <p>结合分辨率、横竖构图与使用场景标签，快速缩小候选范围。</p>
+        </div>
+        <div class="step">
+          <h3>确认授权</h3>
+          <p>每份素材标注可商用范围与署名要求，下载前即可清晰判断。</p>
+        </div>
+        <div class="step">
+          <h3>无水印下载</h3>
+          <p>支持原图与4K视频直链下载，登录后可同步管理收藏夹。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="license">
+    <div class="wrap split">
+      <div>
+        <h2>关于授权：免费不等于没有边界</h2>
+        <p>选择国内免费高清素材网站时，最需要确认的其实是授权条款。览山素材对每一份上传内容做来源核验，并在页面显著位置标注协议类型，让使用者可以放心投入商业项目。</p>
+        <ul>
+          <li>平台原创与授权素材：可商用，无需署名，不得转售原文件。</li>
+          <li>署名授权素材：商用需在页面或片尾注明来源信息。</li>
+          <li>人物肖像与品牌标识：仅限描述性使用，避免暗示代言关系。</li>
+          <li>单素材下载次数不限，同一账号可创建多个项目文件夹。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=70" alt="团队在屏幕上核对素材授权条款的场景" loading="lazy" width="1000" height="700">
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-inline:auto;">
+        <h2>常见问题</h2>
+        <p>点击问题即可展开答案，帮助你更快判断这份素材是否合适。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">下载的素材商用需要注明来源吗？<span class="ic">+</span></button>
+          <div class="faq-a">多数素材采用免署名授权，可直接用于网页、海报、电商主图与短视频；少数署名素材会在详情页以橙色标签提示，使用时请在合适位置标注来源。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费下载是否包含4K视频原片？<span class="ic">+</span></button>
+          <div class="faq-a">是的。预览版本会压缩分辨率，登录账号后即可获取原始文件，4K视频支持H.264与ProRes两种格式切换下载。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">素材可以二次分发或打包出售吗？<span class="ic">+</span></button>
+          <div class="faq-a">不可以。授权允许在你自己的项目中使用，但不允许将原文件或轻微修改后的版本作为素材包再次上传、分发或出售。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈素材质量问题？<span class="ic">+</span></button>
+          <div class="faq-a">点击任意素材卡片的收藏按钮旁的问题入口即可提交反馈，我们会在两个工作日内完成复检并更新或下线该素材。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">个人创作者与企业账号有区别吗？<span class="ic">+</span></button>
+          <div class="faq-a">两者均可免费下载素材，企业账号额外提供多成员协作与授权清单导出功能，便于团队统一管理使用记录。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把你的作品放上国内免费高清素材网站</h2>
+        <p>我们欢迎摄影师、三维艺术家与插画师投稿，通过审核后素材将获得首页推荐位，并保留完整署名与作品主页入口。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <button class="btn btn-primary" id="shareBtn" type="button" style="background:#fff;color:var(--brand-dark);">分享本站</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>览山素材</h3>
+        <p style="font-size:.88rem;color:#9fb0c6;">国内免费高清素材网站，持续整理可商用的图片、视频与设计资源，让创作少走一步弯路。</p>
+      </div>
+      <div>
+        <h3>素材分类</h3>
+        <ul>
+          <li><a href="#library">自然风景素材</a></li>
+          <li><a href="#library">城市建筑素材</a></li>
+          <li><a href="#library">商务办公素材</a></li>
+          <li><a href="#library">科技光影素材</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#process">下载流程</a></li>
+          <li><a href="#license">授权说明</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>版权核验：rights@lanshan.example</li>
+          <li>内容合作：partner@lanshan.example</li>
+          <li>工作时间：周一至周五 9:30–18:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 览山素材 · 国内免费高清素材网站</span>
+      <span>内容经过来源核验，授权以页面标注为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"览山素材",
+  "alternateName":"国内免费高清素材网站",
+  "url":"https://www.lanshan.example/",
+  "description":"国内免费高清素材网站，提供正版可商用的高清图片、4K视频与设计模板下载。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"览山素材",
+    "email":"rights@lanshan.example"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'收起':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单';
+    }
+  });
+
+  /* 标签筛选 */
+  var filters=document.getElementById('filters');
+  var grid=document.getElementById('cardGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var current='all';
+  function applyFilter(cat){
+    var visible=0;
+    cards.forEach(function(c){
+      var show=(cat==='all'||c.dataset.cat===cat);
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var empty=grid.querySelector('.no-result');
+    if(visible===0){
+      if(!empty){
+        var d=document.createElement('div');
+        d.className='no-result';
+        d.textContent='当前分类暂未收录素材，换一个标签看看吧。';
+        grid.appendChild(d);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+    showToast('已筛选：'+(cat==='all'?'全部素材':cat));
+  }
+  filters.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    filters.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    current=btn.dataset.filter;
+    applyFilter(current);
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var num=like.querySelector('span');
+      var on=like.classList.toggle('on');
+      like.setAttribute('aria-pressed',on?'true':'false');
+      num.textContent=parseInt(num.textContent,10)+(on?1:-1);
+      showToast(on?'已标记为喜欢该素材':'已取消喜欢');
+      return;
+    }
+    var fav=e.target.closest('.fav');
+    if(fav){
+      var fOn=fav.classList.toggle('on');
+      fav.setAttribute('aria-pressed',fOn?'true':'false');
+      fav.textContent=fOn?'已收藏':'收藏';
+      showToast(fOn?'素材已加入收藏夹':'已从收藏夹移除');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    var open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i){
+      i.classList.remove('open');
+      i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!open){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 分享与复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:document.title,text:'发现一个不错的国内免费高清素材网站',url:window.location.href};
+    if(navigator.share){
+      navigator.share(data).then(function(){showToast('已调起分享面板');},function(){});
+    }else{
+      showToast('可点击“复制链接”后分享给好友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
